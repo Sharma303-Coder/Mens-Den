@@ -1,0 +1,257 @@
+<!-- filepath: mens-den-website/src/den.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEN’S DEN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto', sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+    header {
+      background: #111;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      color: #FFD700;
+      margin: 0;
+    }
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #FFD700;
+      margin-bottom: 2rem;
+    }
+    .hero {
+      background: url('images/hero.jpg') center/cover no-repeat;
+      color: #fff;
+      padding: 6rem 2rem;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 10px;
+      border: 2px solid #FFD700;
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #FFD700;
+      color: #000;
+    }
+    .grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      align-items: stretch;
+    }
+    .card {
+      background: #111;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+      text-align: left;
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #111;
+      padding: 2rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    footer a { color: #FFD700; margin: 0 10px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>👑 MEN’S DEN</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#blog">Blog</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#events">Events</a>
+      <a href="#merch">Merch</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Destroy. Delusion. Chase Truth.</h2>
+    <p>Welcome to MEN’S DEN — a brotherhood where men rise, build strength, and leave legacies.</p>
+    <a href="#community" class="btn">Join the Movement</a>
+    <a href="#merch" class="btn">Shop Merch</a>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>The MEN’S DEN is a movement built on strength, brotherhood, and legacy. Founded to raise men who build generations.</p>
+  </section>
+
+  <section id="manifesto">
+    <div class="card">
+      <h2>MISSION</h2>
+      <p>Empower men to embrace Discipline, truth, and recovery by sculpting themselves into leaders who embody Masculinity excellence and brotherhood.</p>
+    </div>
+  </section>
+
+  <section id="manifesto">
+    <div class="card">
+      <h2>VISION</h2>
+      <p>To build a generation of men who live with purpose, lead with integrity, and leave behind legacies that impact families, communities, and society for decades to come.</p>
+    </div>
+  </section>
+
+  <section id="manifesto">
+    <div class="card">
+      <h2>PURPOSE</h2>
+      <p>
+        <ol>
+          <li>Men to think for themselves and seek truth.</li>
+          <li>Create a space for growth, accountability, and brotherhood.</li>
+          <li>Restore masculine values in a confused society.</li>
+          <li>Equip men with tools for fitness, finance, mindset, and leadership.</li>
+        </ol>
+      </p>
+    </div>
+  </section>
+
+  <section id="manifesto">
+    <h2><b><u>IMPACT</u></b></h2>
+    <div class="card">
+      <h2><b><u>ON MEN</u></b></h2>
+      <p>
+        <ul>
+          <li>Builds resilience, discipline, and confidence.</li>
+          <li>Breaks destructive habits and addictions.</li>
+          <li>Forges leaders who thrive in real life.</li>
+          <li>Creates a lifelong brotherhood.</li>
+        </ul>
+      </p>
+    </div>
+  </section>
+
+  <section id="manifesto">
+    <div class="card">
+      <h2><b><u>ON SOCIETY</u></b></h2>
+      <p>
+        <ul>
+          <li>Raises strong fathers, husbands, and leaders.</li>
+          <li>Elevates financial intelligence and discipline.</li>
+          <li>Restores masculine order as a foundation of families.</li>
+          <li>Breaks cycles of weakness, confusion, and moral decay.</li>
+        </ul>
+      </p>
+    </div>
+  </section>
+
+  <section class="hero">
+    <h2>Masculinity. Discipline. Truth. Recovery. Brotherhood</h2>
+    <p>JOIN THE TRIBE. ELEVATE YOUR MINDSET</p>
+  </section>
+
+  <section id="blog">
+    <h2>Latest Blog Posts</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Why Discipline Outlasts Motivation</h3>
+        <a href="c:\Users\ROGERS\Desktop\discipline.index.html" class="btn">Read More</a>
+      </div>
+      <div class="card">
+        <h3>Building Legacy through Brotherhood</h3>
+        <p>How MEN’S DEN transforms men into leaders.</p>
+        <a href="c:\Users\ROGERS\Desktop\legacy.html" class="btn">Read More</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="podcast">
+    <h2>Podcast</h2>
+    <div class="card">
+      <p>🎙 Money, Masculinity & Legacy — Listen to our latest episode.</p>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Events & Camps</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>MEN’S DEN Camp 2025</h3>
+        <p>Register now to be part of a life-changing experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="merch">
+    <h2>Shop Merch</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="c:\Users\ROGERS\Downloads\Men's T-Shirt.jpeg" alt="Men’s Den T-shirt">
+        <h3>Official T-shirt</h3>
+        <p>KSh 1,500</p>
+      </div>
+      <div class="card">
+        <img src="c:\Users\ROGERS\Downloads\Men's Cap.png" alt="Men’s Den Cap">
+        <h3>Black Cap</h3>
+        <p>KSh 800</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <h2>Join the Brotherhood</h2>
+    <p>Connect via Telegram, WhatsApp, and exclusive forums.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email us on: Officialmensden@gmail.com</p>
+    <p>WhatsApp: +254 115512081</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 MEN’S DEN | Raise Men. Lead Generations.</p>
+    <div>
+      <a href="https://tiktok.com/@mensden77">TikTok</a> | <a href="https://www.youtube.com/@MENSDEN-254">YouTube</a> | <a href="https://t.me/Mens_Den254">Telegram</a> | <a href="https://ngl.link/mensden">ngl</a> | <a href="https://whatsapp.com/channel/0029Vac2K4I545v4sbJs6w19">WhatsApp</a>
+    </div>
+  </footer>
+</body>
+</html>
